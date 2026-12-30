@@ -1,0 +1,14 @@
+<img width="893" height="421" alt="Capture d’écran 2026-12-30 011617" src="https://github.com/user-attachments/assets/63233521-8376-44ee-855e-3fa71bcbffdb" />
+<img width="540" height="459" alt="Capture d’écran 2026-12-30 012404" src="https://github.com/user-attachments/assets/9d3fc5e4-d1db-4615-a878-cc0a2df5999c" />
+<img width="536" height="448" alt="Capture d’écran 2026-12-30 012613" src="https://github.com/user-attachments/assets/c69d9a83-4688-4c8e-9df9-05ff84ced7d5" />
+<img width="533" height="451" alt="Capture d’écran 2026-12-30 012709" src="https://github.com/user-attachments/assets/d3c13c5e-3dd3-468f-9ce3-df01e964fe73" />
+<img width="541" height="446" alt="Capture d’écran 2026-12-30 013145" src="https://github.com/user-attachments/assets/03da20e6-da0e-491b-87db-8be7a7c57abd" />
+<img width="539" height="339" alt="Capture d’écran 2026-12-30 013224" src="https://github.com/user-attachments/assets/a179c28e-3ba1-499a-bf8a-85aa536d2071" />
+<img width="542" height="458" alt="Capture d’écran 2026-12-30 013306" src="https://github.com/user-attachments/assets/dc372f8f-3221-4746-aa8f-4a62d47d3032" />
+<img width="896" height="376" alt="Capture d’écran 2026-12-30 021511" src="https://github.com/user-attachments/assets/41e4b70f-ca3f-4eef-9c0e-9f2b69369305" />
+<img width="701" height="397" alt="Capture d’écran 2026-12-30 021622" src="https://github.com/user-attachments/assets/ea543aed-cb64-4c70-acdd-76a1918f1d93" />
+<img width="581" height="398" alt="Capture d’écran 2026-12-30 021659" src="https://github.com/user-attachments/assets/ad8015e4-1df3-4483-afb8-74bc5b46275a" />
+<img width="571" height="412" alt="Capture d’écran 2026-12-30 021747" src="https://github.com/user-attachments/assets/3ac7f3ec-8a75-4cc6-a32e-d54d73accfe7" />
+<img width="669" height="386" alt="Capture d’écran 2026-12-30 023529" src="https://github.com/user-attachments/assets/a0f6ab1d-def3-4b48-895c-6600ee8f9ec1" />
+<img width="542" height="211" alt="Capture d’écran 2026-12-30 023600" src="https://github.com/user-attachments/assets/24de6231-b2ef-44b6-ba09-7ed5b88b23c6" />
+<img width="469" height="341" alt="Capture d’écran 2026-12-30 023733" src="https://github.com/user-attachments/assets/27883988-ebac-4c2d-9d59-20c08faaf7b0" />
